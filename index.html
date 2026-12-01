@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+
+<head>
+
+	<style>
+		body{
+		font-family: tahoma;
+		text-align: center;
+		background: whitesmoke;
+		border: 10px solid red;
+		}
+		header{
+		letter-spacing: 6px;
+		color: red;
+		background: lightgreen;
+		padding: 30px;
+		font-size: 2em;
+		}
+		h2{
+		font-size: 2.8em;
+		width: 100%;
+		color: red;
+		}
+		h3{
+		font-size: 1.5em;
+		color: cornflowerblue;
+		}
+		h4{
+		font-size: 1.5em;
+		color: red;
+		}
+		h5{
+		font-size: 1.8em;
+		}
+		h6{
+		font-size: 1.3em;
+		}
+		
+		.container{
+		display: flex;
+		justify-content: center;
+		flex-wrap: wrap;
+		}
+		.card{
+		border: 1px solid #ccc;
+		background-color: ivory;
+		margin: 25px;
+		padding: 25px;
+		box-shadow: 6px 6px 6px rgba(0,0,0,0.3);
+		}
+		.card{
+		flex-basis: 325px;
+		}
+		header h1{
+		font-size: 5em;
+		}
+		.icons{
+		font-size: 8em;
+		padding: 25px;
+		}
+		button, .button{
+		background: red;
+		border: 0;
+		color: white;
+		padding: 10px;
+		width: 100%;
+		margin-bottom: 10px;
+		font-size: 20px;
+		}
+		.blue{
+		background: cornflowerblue;
+		}
+		td{
+		padding: 10px;
+		font-size: 22px;
+		}
+		table{
+		margin: auto;
+		font-size: 22px;
+		}
+		#myOrder{
+		background-color: cornflowerblue;
+		padding: 25px;
+		display: none;
+		word-spacing: 3px;
+		font-size:26px;
+		}
+		.footer{
+		padding: 5px;
+		background: lightgreen;
+		}
+		
+		.btnstyle{
+		float: left;
+		}
+		
+	</style>
+
+</head>
+
+<body>
+
+	<header>
+		<h1>
+			PEAK CYCLING
+			<br>
+		</h1>
+		
+		<div class="logo">
+			<img src="pics/logo2.png"  >
+		</div>
+		
+		<h4>
+				Pedal to the Medal!
+		</h4>
+	</header>
+	
+	<br>
+	
+	<section>
+		<section class="blue container">
+		<h5>
+		<p>
+			<u>VISION:</u> To sell  TOP OF THE RANGE bicycles at a fair price!
+		</p>
+		<br><br>
+		<p>
+			<u>ABOUT US:</u> Established in 2002, by Chris Joubert. Over the years we've sold over 5,000 bikes to pro cyclists or clients just looking for a thrill!
+		</p>
+		</h5>
+		</section>
+		
+		<section class="blue container">
+			<h2>
+				SERVICES WE OFFER
+			</h2>
+			<article class="card"> 
+				<div class="icons"> &#x1F6B4;
+				</div>
+				<h3> Bike Fitment </h3>
+				<p> Our expert setup will enable you to enjoy a comfortable ride! </p>
+			</article>
+			
+			<article class="card"> 
+				<div class="icons"> &#128295;
+				</div>
+				<h3> Bike Service </h3>
+				<p> Our bike maintenance includes anything you desire! 
+				<br><br>...From repairing a broken chain to washing your bike  </p>	
+			</article>
+			
+			<article class="card"> 
+				<div class="icons"> &#x1F6B2;
+				</div>
+				<h3> We sell Bikes </h3>
+				<p> We will ensure that you have an excellent ride that won't cost you an arm and a leg!
+				<br><br>Whether it's brand new or second hand, we will have it  </p>	
+			</article>
+			
+		</section>
+		
+		<section class="blue container">
+			<h2>
+				OUR TEAM
+			</h2>
+			
+			<article class="card"> 
+				<div class="icons"> &#x1F91D;
+				</div>
+				<h3> Matt Birman </h3>
+				<p> Owner </p>
+			</article>
+			
+			<article class="card"> 
+				<div class="icons"> &#128587;
+				</div>
+				<h3> Jenna Gibson </h3>
+				<p> Manager </p>
+			
+			</article>
+			
+			<article class="card"> 
+				<div class="icons"> &#x1F3C3;
+				</div>
+				<h3> Adam Killian </h3>
+				<p> Worker </p>
+			</article>
+			
+			<article class="card"> 
+				<div class="icons"> 	&#x1F60E;
+				</div>
+				<h3> Jerry Hamlet </h3>
+				<p> Worker </p>
+			
+			</article>
+			
+			<article class="card"> 
+				<div class="icons"> 	&#x1F6B2;
+				</div>
+				<h3> Penny Nel </h3>
+				<p> Bike Fitment Technician  </p>
+			</article>
+			
+			<article class="card"> 
+				<div class="icons"> 	&#x2699;
+				</div>
+				<h3> Bob Swaney </h3>
+				<p> Mechanic </p>
+			
+			</article>
+			
+		</section>
+		
+		
+		
+		<section>
+		<br>
+			<h2> CUSTOMIZE AND ORDER YOUR OWN BIKE: </h2>
+			<form id="my-form">
+				<table>
+				
+					<tr>
+					<td> <h3> Personal Information </h3> </td>
+					</tr>
+					
+					<tr>
+						<td> Name: </td>
+						<td> <input type="text" size="30"
+						name="my-name" id="name" value="" > </td>
+					</tr>
+					
+					<tr>
+						<td> Address: </td>
+						<td> <input type="text" size="30"
+						name="my-address" id="address" value="" > </td>
+					</tr>
+					
+					<tr>
+						<td> Email: </td>
+						<td> <input type="text" size="30"
+						name="my-email" id="email" value="" > </td>
+					</tr>
+					
+					<tr>
+						<td> Telephone Number: </td>
+						<td> <input type="text" size="30"
+						name="my-phone" id="phone" value="" > </td>
+					</tr>
+					
+					<tr>
+					<td> <h3>Design your Bike!</h3> </td>
+					</tr>
+					
+					<tr>
+			
+					<td>
+						<input class="button"
+						type="button"
+						id="roadB"
+						value="Road Bike"
+						onclick="road();">
+						
+					</td>
+					
+					<td>
+						<input class="button"
+						type="button"
+						id="mtbB"
+						value="Mountain Bike"
+						onclick="mtb();">
+						
+					</td>
+					
+					</tr>
+					
+				
+<! Road bike >					
+					<tr style="display: none" id="rwheelRow">
+						<td> Wheel size: </td>
+						<td> 
+						<select name="my-rwheel">
+							<option> 26 inch</option>
+							<option> 27.5 inch </option>
+							<option> 29 inch </option>
+						</select>
+						</td>
+					</tr>
+					
+					<tr style="display: none" id="rwheelCompRow">
+						<td> Wheel Composite: </td>
+						<td> 
+						<select name="my-rwheelComp">
+							<option> Aluminium </option>
+							<option> Carbon Fibre </option>
+						</select>
+						</td>
+					</tr>
+					
+					<tr style="display:none" id="rframeRow">
+						<td> Frame Composite: </td>
+						<td> 
+						<select name="my-rframe">
+							<option> Steel </option>
+							<option> Aluminium </option>
+							<option> Carbon Fibre </option>
+						</select>
+						</td>
+					</tr>
+				
+					
+					<tr style="display:none" id="rAeroRow">
+						<td> Aerokit: </td>
+						<td> 
+						<select name="my-rAero">
+							<option> None </option>
+							<option> Seat post  </option>
+							<option> Stem+Handlebar  </option>
+							<option> Stem+Handlebar+Seat post </option>
+	
+						</select>
+						</td>
+					</tr>
+					
+					<tr style="display:none" id="rColourRow">
+						<td> Colour: </td>
+						<td> 
+						<select name="my-rColour">
+							<option> &#x26AA; </option>
+							<option> &#x26AB; </option>
+							<option> &#x1F534; </option>
+							<option> &#x1F535; </option>
+	
+						</select>
+						</td>
+					</tr>
+					
+					
+					<tr style="display:none" id="rdiscRow">
+						<td> Disc Brakes: </td>
+						<td> 
+						<input type="checkbox" name="my-rdisc" id="my-rdisc1" onclick="disc()">
+						</td>
+					</tr>
+					
+					
+					<tr style="display:none" id="rdi1Row">
+						<td> Electronic Shifting: </td>
+						<td> 
+						<input type="checkbox" name="my-rdi1" id="my-rdi11" onclick="di1()">
+						</td>
+					</tr>
+					
+					
+					<tr style="display:none" id="rfGroupRow">
+						<td> Front Crankset: </td>
+						
+						<td>
+						<select name="my-rfront">
+							<option> 48/32 </option>
+							<option> 50/34 </option>
+							<option> 52/36 </option>
+						</select>
+						</td>
+						
+					</tr>
+						
+						
+					
+					<tr style="display:none" id="rGroupRow">
+						<td> Rear Cassette: </td>
+						
+						<td>						
+						<select name="my-rSpeed">
+							<option> 11 Speed </option>
+							<option> 12 Speed </option>
+						</select>
+						</td>
+						
+						<td>
+						<select name="my-rBig">
+							<option> 26 </option>
+							<option> 28 </option>
+							<option> 30 </option>
+							<option> 32 </option>
+							<option> 34 </option>
+						</select>
+						</td>
+						
+						<td> x </td>
+						
+						<td>
+						<select name="my-rSmall">
+							<option> 10 </option>
+							<option> 11 </option>
+							<option> 12 </option>
+						</select>
+						</td>
+						
+					</tr>
+					
+					
+					<tr style="display:none" id="rqtyRow">
+						<td> Quantity: </td>
+						<td> 
+						<input type="number" name="my-rqty"
+						value="1" min="1" max="3">
+						<small>(max 3)</small>
+						</td>
+					</tr>
+					
+					
+					<tr style="display:none" id="rsizeBtnRow">
+						<td id="ct" > Frame size: </td>
+						
+					
+						<td id="c1" class="btnstyle">
+						<button 
+						value="48" 
+						id="48btn" 
+						href="#"
+						onclick="btn48(); return false;">
+						<label for="48btn"> 48 </label>
+						</td>
+			
+						<td id="c2" class="btnstyle">
+						<button 
+						value="50" 
+						id="50btn" 
+						href="#"
+						onclick="btn50(); return false;">
+						<label for="50btn"> 50 </label>
+						</td>
+						
+						<td id="c3" class="btnstyle">
+						<button 
+						value="52" 
+						id="52btn" 
+						href="#"
+						onclick="btn52(); return false;">
+						<label for="52btn"> 52 </label>
+						</td>
+						
+						<td id="c4" class="btnstyle">
+						<button 
+						value="54" 
+						id="54btn" 
+						href="#"
+						onclick="btn54(); return false;">
+						<label for="54btn"> 54 </label>
+						</td>
+						
+						<td id="c5" class="btnstyle">
+						<button 
+						value="56" 
+						id="56btn" 
+						href="#"
+						onclick="btn56(); return false;">
+						<label for="56btn"> 56 </label>
+						</td>
+						
+						<td id="c6" class="btnstyle" >
+						<button 
+						value="58" 
+						id="58btn"
+						href="#"						
+						onclick="btn58(); return false;">
+						<label for="58btn"> 58 </label>
+						</td>
+					
+					
+					</tr>					
+					
+<! MTB >					
+					
+					<tr style="display: none" id="mwheelRow">
+						<td> Wheel size: </td>
+						<td> 
+						<select name="my-mwheel">
+							<option> 24 inch </option>
+							<option> 26 inch </option>
+							<option> 27.5 inch </option>
+							<option> 29 inch </option>
+						</select>
+						</td>
+					</tr>
+					
+					
+					<tr style="display: none" id="mwheelCompRow">
+						<td> Wheel Composite: </td>
+						<td> 
+						<select name="my-mwheelComp">
+							<option> Aluminium </option>
+							<option> Carbon Fibre </option>
+						</select>
+						</td>
+					</tr>
+					
+					
+					<tr style="display:none" id="mtubeRow">
+						<td> Tubeless: </td>
+						<td> 
+						<input type="checkbox" name="my-mtube" id="my-mtube1" onclick="tube()">
+						</td>
+					</tr>
+					
+					
+					<tr style="display:none" id="mcleatRow">
+						<td> Cleats: </td>
+						<td> 
+						<input type="checkbox" name="my-mcleat" id="my-mcleat1" onclick="cleat()">
+						</td>
+					</tr>
+					
+					
+					<tr style="display:none" id="mframeRow">
+						<td> Frame Composite: </td>
+						<td> 
+						<select name="my-mframe">
+							<option> Steel </option>
+							<option> Aluminium </option>
+							<option> Titanium </option>
+							<option> Carbon Fibre </option>
+						</select>
+						</td>
+					</tr>
+					
+					
+					<tr style="display:none" id="mshockRow">
+						<td> Suspension: </td>
+						<td>
+						<select name="my-mshocks">
+							<option> Hard Tail</option>
+							<option> Soft Tail </option>
+						</select>
+						</td>
+					</tr>
+					
+					
+					<tr style="display:none" id="mColourRow">
+						<td> Colour: </td>
+						<td> 
+						<select name="my-mColour">
+							<option> &#x26AA; </option>
+							<option> &#x26AB; </option>
+							<option> &#x1F534; </option>
+							<option> &#x1F535; </option>
+	
+						</select>
+						</td>
+					</tr>
+					
+					
+					<tr style="display:none" id="mdi2Row">
+						<td> Electronic Shifting: </td>
+						<td> 
+						<input type="checkbox" name="my-mdi2" id="my-mdi21" onclick="di2()">
+						</td>
+					</tr>
+					
+					
+					<tr style="display:none" id="mfGroupRow">
+						<td> Front Crankset: </td>
+						
+						<td>						
+						<select name="my-mfront">
+							<option> 32 </option>
+							<option> 34 </option>
+							<option> 36 </option>
+							<option> 38 </option>
+						</select>
+						</td>
+							
+					</tr>
+					
+					
+					<tr style="display:none" id="mGroupRow">
+						<td> Rear Cassette: </td>
+						
+						<td>						
+						<select name="my-mSpeed">
+							<option> 8 Speed </option>
+							<option> 9 Speed </option>
+							<option> 10 Speed </option>
+							<option> 11 Speed </option>
+							<option> 12 Speed </option>
+						</select>
+						</td>
+						
+						<td>
+						<select name="my-mBig">
+							<option> 44 </option>
+							<option> 46 </option>
+							<option> 48 </option>
+							<option> 50 </option>
+						</select>
+						</td>
+						
+						<td> x </td>
+						
+						<td>
+						<select name="my-mSmall">
+							<option> 10 </option>
+							<option> 11 </option>
+						</select>
+						</td>
+						
+					</tr>
+					
+					
+					<tr style="display:none" id="mqtyRow">
+						<td> Quantity: </td>
+						<td> 
+						<input type="number" name="my-mqty"
+						value="1" min="1" max="3">
+						<small>(max 3)</small>
+						</td>
+					</tr>
+					
+					
+					<tr style="display:none" id="msizeBtnRow">
+						<td id="ct" > Frame size: </td>
+						
+					
+						<td id="m1" class="btnstyle">
+						<button 
+						value="XS" 
+						id="XSbtn" 
+						href="#"
+						onclick="btnXS(); return false;">
+						<label for="XSbtn"> XS </label>
+						</td>
+			
+						<td id="m2" class="btnstyle">
+						<button 
+						value="S" 
+						id="Sbtn" 
+						href="#"
+						onclick="btnS(); return false;">
+						<label for="Sbtn"> S </label>
+						</td>
+						
+						<td id="m3" class="btnstyle">
+						<button 
+						value="M" 
+						id="Mbtn" 
+						href="#"
+						onclick="btnM(); return false;">
+						<label for="Mbtn"> M </label>
+						</td>
+						
+						<td id="m4" class="btnstyle">
+						<button 
+						value="L" 
+						id="Lbtn" 
+						href="#"
+						onclick="btnL(); return false;">
+						<label for="Lbtn"> L </label>
+						</td>
+						
+						<td id="m5" class="btnstyle">
+						<button 
+						value="XL" 
+						id="XLbtn" 
+						href="#"
+						onclick="btnXL(); return false;">
+						<label for="XLbtn"> XL </label>
+						</td>
+					
+					</tr>
+			
+					<tr>
+						<br>
+					</tr>
+					
+					<tr>
+						<td colspan="2">
+						
+						<input class="button"
+						id="place"
+						style="display:none"
+						type="button"
+						value="Get an INSTANT quote"
+						onclick="costf(); placeOrder(); empty()">
+						
+						<input class="button"
+						type="reset" 
+						value="Clear"
+						onclick="clea();"
+						id="clearl">
+						
+						</td>
+					</tr>
+					
+				</table>
+				<br>
+				
+				<h6>
+				
+				<div id="myOrder">
+				</div>
+				
+				</h6>
+	
+				</form>
+				
+				
+				
+				<table>
+				
+				<tr style="display:none" id="shopid" >
+				<td>
+				<input type="button" class="button" value="Send order to our Shop" href="#" onclick="shopalert()"> 
+				</td>
+				</tr>
+				
+				</table>
+				<br>
+		</section>
+	
+	</section>
+	
+				
+	
+	
+	<div class="footer">
+		<h2> Thanks for visiting!</h2>
+		<div class="container">
+		<article class="card">
+			<h3> Visit Us</h3>
+			<p> We look forward to seeing you at our shop!
+				<h6> <b> <br> 10 Beam Avenue
+				<br>Summerstrand
+				<br>Port Elizabeth
+				<br> 6001 </p> </b> 
+				</h6>
+		</article>
+		
+		<article class="card">
+			<h3> Contact Us</h3>
+			<p>We would love to hear from you! 
+				<h6> <b> <br> Email: peakcycling@gmail.com
+				<br> Tel: 012 343 3432 </b> </h6>
+			</p>
+		</article>
+		
+		</div>
+		<tr>
+		<br>
+		<td> <img src="pics/facebook.png" width="80" height="80"> </td>
+		<td> <img src="pics/in.png" width="85" height="85"> </td>
+		<td> <img src="pics/twitter.png" width="80" height="80"> </td>
+		</tr>
+		<br><br>
+		 <b> &copy; 2021, Peak Cycling </b>
+		 
+	</div>
+	
+	<script>
+		var r=1;
+		var m=1;
+		var bttn="Please Enter Size";
+		var mbttn="Please Enter Size";
+		var dvalue="No";
+		var tvalue="No";
+		var cvalue="No";
+		var cost=0;
+		var di1value="No";
+		var di2value="No";
+
+		
+		function costf(){
+			
+			cost=0;
+			
+			if(r>1) {
+			
+			var varf = document.getElementById("my-form");
+			v1=varf.elements["my-rwheel"].value;
+			v2=varf.elements["my-rwheelComp"].value;
+			v3=varf.elements["my-rframe"].value;
+			v4=varf.elements["my-rAero"].value;
+			v5=varf.elements["my-rqty"].value;
+			
+		
+			if(v1=="26 inch"){
+				cost+=10000; }
+			
+			else if(v1=="27.5 inch"){
+				cost+=11000; }
+			
+			else if(v1=="29 inch"){
+				cost+=12000; }
+			
+			
+			if(v2=="Carbon Fibre"){
+				cost+=10000; }
+		
+		
+			if(v3=="Aluminium"){
+				cost+=10000; }
+
+			else if(v3=="Carbon Fibre"){
+				cost+=25000; }
+		
+		
+			if(v4=="Seat post"){
+				cost+=2500; }
+		
+			else if(v4=="Stem+Handlebar"){
+				cost+=2500; }
+
+			else if(v4=="Stem+Handlebar+Seat post"){
+				cost+=5000; }
+		
+		
+			cost+=3000;
+				
+			
+			if(dvalue=="Yes"){
+				cost+=9000; }
+				
+			if(di1value=="Yes") {
+				cost+=25000; }	
+		
+		
+			if(bttn=="48"){
+				cost+=20000; }
+			
+			else if(bttn=="50"){
+				cost+=21000; }
+				
+			else if(bttn=="52"){
+				cost+=22000; }
+				
+			else if(bttn=="54"){
+				cost+=23000; }
+				
+			else if(bttn=="56"){
+				cost+=24000; }
+				
+			else if(bttn=="58"){
+				cost+=25000; }
+				
+			cost+=4000;
+				
+				
+			if(v5=="1"){
+				cost=cost*1; }
+			
+			else if(v5=="2"){
+				cost=cost*2; }
+				
+			else if(v5="3"){
+				cost=cost*3; }
+				
+				
+			}
+			
+			
+			else if(m>1) {
+			
+			var varf = document.getElementById("my-form");
+			v1=varf.elements["my-mwheel"].value;
+			v2=varf.elements["my-mwheelComp"].value;
+			v3=varf.elements["my-mframe"].value;
+			v4=varf.elements["my-mshocks"].value;
+			v5=varf.elements["my-mqty"].value;
+		
+			if(v1=="24 inch"){
+				cost+=10000; }
+			
+			else if(v1=="26 inch"){
+				cost+=11000; }
+				
+			else if(v1=="27.5 inch"){
+				cost+=12000; }
+			
+			else if(v1=="29 inch"){
+				cost+=13000; }
+			
+			
+			if(v2=="Carbon Fibre"){
+				cost+=10000; }
+		
+			
+			if(tvalue=="Yes") {
+				cost+=5000; }
+				
+			if(cvalue=="Yes") {
+				cost+=1500; }
+				
+			if(di2value=="Yes") {
+				cost+=25000; }
+	
+			
+			if(v3=="Aluminium"){
+				cost+=10000; }
+				
+			else if(v3=="Titanium"){
+				cost+=15000; }
+
+			else if(v3=="Carbon Fibre"){
+				cost+=25000; }
+		
+		
+			if(v4=="Hard Tail"){
+				cost+=5000; }
+		
+			else if(v4=="Soft Tail"){
+				cost+=15000; }
+		
+		
+			cost+=3000;
+		
+		
+			if(mbttn=="XS"){
+				cost+=20000; }
+			
+			else if(mbttn=="S"){
+				cost+=21000; }
+				
+			else if(mbttn=="M"){
+				cost+=22000; }
+				
+			else if(mbttn=="L"){
+				cost+=23000; }
+				
+			else if(mbttn=="XL"){
+				cost+=24000; }
+				
+			
+			cost+=4000;	
+				
+				
+			if(v5=="1"){
+				cost=cost*1; }
+			
+			else if(v5=="2"){
+				cost=cost*2; }
+				
+			else if(v5="3"){
+				cost=cost*3; }
+			
+				
+			}
+		
+		}
+		
+		
+		
+		
+		function placeOrder () {
+			
+			var orderForm = document.getElementById("my-form");
+			
+			if(r>1) {
+			results = "<h2>YOUR ORDER</h2>";
+			results += "<br>Name: " + orderForm.elements["my-name"].value;
+			results += "<br>Address: " + orderForm.elements["my-address"].value;
+			results += "<br>Email Adress: " + orderForm.elements["my-email"].value;
+			results += "<br>Telephone number: " + orderForm.elements["my-phone"].value;
+			
+			results += "<br><br>Wheel size:  " + orderForm.elements["my-rwheel"].value;
+			results += "<br>Wheel composite:  " + orderForm.elements["my-rwheelComp"].value;
+			results += "<br>Frame composite:  " + orderForm.elements["my-rframe"].value;
+			results += "<br>Aerokit:  " + orderForm.elements["my-rAero"].value;
+			results += "<br>Colour:  " + orderForm.elements["my-rColour"].value;
+			results += "<br>Disc Brakes: " + dvalue;
+			results += "<br>Electronic Shifting: " + di1value;
+			results += "<br>Front Crankset:  " + orderForm.elements["my-rfront"].value;
+			results += "<br>Rear Cassette:  " + orderForm.elements["my-rSpeed"].value + "=" + orderForm.elements["my-rBig"].value + "x" + orderForm.elements["my-rSmall"].value;
+			results += "<br>Quantity: " + orderForm.elements["my-rqty"].value;
+			results += "<br>Frame size:  " + bttn;
+			
+			results += "<br><br>Total cost:  " + "R" + cost;
+			}
+			
+			else if(m>1) {
+			results = "<h2>YOUR ORDER</h2>";
+			results += "<br>Name: " + orderForm.elements["my-name"].value;
+			results += "<br>Address: " + orderForm.elements["my-address"].value;
+			results += "<br>Email Adress: " + orderForm.elements["my-email"].value;
+			results += "<br>Telephone number: " + orderForm.elements["my-phone"].value;
+			
+			results += "<br><br>Wheel size: " + orderForm.elements["my-mwheel"].value;
+			results += "<br>Wheel Composite: " + orderForm.elements["my-mwheelComp"].value;
+			results += "<br>Tubeless: " + tvalue;
+			results += "<br>Cleats: " + cvalue;
+			results += "<br>Frame Composite: " + orderForm.elements["my-mframe"].value;
+			results += "<br>Suspension: " + orderForm.elements["my-mshocks"].value;
+			results += "<br>Colour:  " + orderForm.elements["my-mColour"].value;
+			results += "<br>Electronic Shifting: " + di2value;
+			results += "<br>Front Crankset: " + orderForm.elements["my-mfront"].value;
+			results += "<br>Rear Cassette:  " + orderForm.elements["my-mSpeed"].value + "=" + orderForm.elements["my-mBig"].value + "x" + orderForm.elements["my-mSmall"].value;
+			results += "<br>Quantity: " + orderForm.elements["my-mqty"].value;
+			results += "<br>Frame size:  " + mbttn;
+			
+			results += "<br><br>Total cost:  " + "R" + cost;
+			}
+			
+			var orderResults = document.getElementById("myOrder");
+				orderResults.style.display = "block";
+				orderResults.innerHTML = results;
+			
+		}
+		
+		
+		function disc() {
+			var dCheckVar= document.getElementById("my-rdisc1");
+		
+			if(dCheckVar.checked) {
+			dvalue="Yes";
+			return dvalue;
+			dvalue="No";
+			}
+			
+			else {
+			dvalue="No";
+			}
+			
+		}
+		
+		function tube() {
+			var tCheckVar= document.getElementById("my-mtube1");
+		
+			if(tCheckVar.checked) {
+			tvalue="Yes";
+			return tvalue;
+			tvalue="No";
+			}
+			
+			else {
+			tvalue="No";
+			}
+			
+		}
+		
+		function cleat() {
+			var cCheckVar= document.getElementById("my-mcleat1");
+		
+			if(cCheckVar.checked) {
+			cvalue="Yes";
+			return cvalue;
+			cvalue="No";
+			}
+			
+			else {
+			cvalue="No";
+			}
+			
+		}
+		
+		
+		function di1() {
+			var di1CheckVar= document.getElementById("my-rdi11");
+		
+			if(di1CheckVar.checked) {
+			di1value="Yes";
+			return di1value;
+			di1value="No";
+			}
+			
+			else {
+			di1value="No";
+			}
+			
+		}
+		
+		
+		function di2() {
+			var di2CheckVar= document.getElementById("my-mdi21");
+		
+			if(di2CheckVar.checked) {
+			di2value="Yes";
+			return di2value;
+			di2value="No";
+			}
+			
+			else {
+			di2value="No";
+			}
+			
+		}
+		
+		function empty() {
+		
+			var mis=document.getElementById("my-form");	
+			
+			res1 = mis.elements["my-name"].value;
+			res2 = mis.elements["my-address"].value;
+			res3 = mis.elements["my-email"].value;
+			res4 = mis.elements["my-phone"].value;
+			
+			
+			if(res1=="") {
+			alert("Please enter ALL personal information")
+			myOrder.style="display:none";
+			shopid.style="display:none";
+			}
+			
+			else if(res2=="") {
+			alert("Please enter ALL personal information")
+			myOrder.style="display:none";
+			shopid.style="display:none";
+			}
+			
+			else if(res3=="") {
+			alert("Please enter ALL personal information")
+			myOrder.style="display:none";
+			shopid.style="display:none";
+			}
+			
+			else if(res4=="") {
+			alert("Please enter ALL personal information")
+			myOrder.style="display:none";
+			shopid.style="display:none";
+			}
+			
+			else{
+			shopid.style="display:block";
+			}	
+		
+			
+		}
+		
+		
+		
+		function shopalert() {
+			alert("Thank you! Our shop will contact you soon with further information");
+		}
+		
+		
+		function btn48() {
+		bttn=48;
+		c2.style="display:none";
+		c3.style="display:none";
+		c4.style="display:none";
+		c5.style="display:none";
+		c6.style="display:none";
+		const button= document.querySelector("button")
+		button.disabled= true;
+		return bttn;
+		bttn="Please Enter Size";
+		}
+		
+		function btn50() {
+		bttn=50;
+		c1.style="display:none";
+		c3.style="display:none";
+		c4.style="display:none";
+		c5.style="display:none";
+		c6.style="display:none";
+		const button= document.querySelector("button")
+		button.disabled= true;
+		return bttn;
+		bttn="Please Enter Size";
+		}
+		
+		function btn52() {
+		bttn=52;
+		c1.style="display:none";
+		c2.style="display:none";
+		c4.style="display:none";
+		c5.style="display:none";
+		c6.style="display:none";
+		const button= document.querySelector("button")
+		button.disabled= true;
+		return bttn;
+		bttn="Please Enter Size";
+		}
+		
+		function btn54() {
+		bttn=54;
+		c1.style="display:none";
+		c2.style="display:none";
+		c3.style="display:none";
+		c5.style="display:none";
+		c6.style="display:none";
+		const button= document.querySelector("button")
+		button.disabled= true;
+		return bttn;
+		bttn="Please Enter Size";
+		}
+		
+		function btn56() {
+		bttn=56;
+		c1.style="display:none";
+		c2.style="display:none";
+		c3.style="display:none";
+		c4.style="display:none";
+		c6.style="display:none";
+		const button= document.querySelector("button")
+		button.disabled= true;
+		return bttn;
+		bttn="Please Enter Size";
+		}
+		
+		function btn58() {
+		bttn=58;
+		c1.style="display:none";
+		c2.style="display:none";
+		c3.style="display:none";
+		c4.style="display:none";
+		c5.style="display:none";
+		const button= document.querySelector("button")
+		button.disabled= true;
+		return bttn;
+		bttn="Please Enter Size";
+		}
+		
+		
+		
+		function btnXS() {
+		mbttn="XS";
+		m2.style="display:none";
+		m3.style="display:none";
+		m4.style="display:none";
+		m5.style="display:none";
+		const button= document.querySelector("button")
+		button.disabled= true;
+		return mbttn;
+		}
+		
+		function btnS() {
+		mbttn="S";
+		m1.style="display:none";
+		m3.style="display:none";
+		m4.style="display:none";
+		m5.style="display:none";
+		const button= document.querySelector("button")
+		button.disabled= true;
+		return mbttn;
+		}
+		
+		function btnM() {
+		mbttn="M";
+		m1.style="display:none";
+		m2.style="display:none";
+		m4.style="display:none";
+		m5.style="display:none";
+		const button= document.querySelector("button")
+		button.disabled= true;
+		return mbttn;
+		}
+		
+		function btnL() {
+		mbttn="L";
+		m1.style="display:none";
+		m2.style="display:none";
+		m3.style="display:none";
+		m5.style="display:none";
+		const button= document.querySelector("button")
+		button.disabled= true;
+		return mbttn;
+		}
+		
+		function btnXL() {
+		mbttn="XL";
+		m1.style="display:none";
+		m2.style="display:none";
+		m3.style="display:none";
+		m4.style="display:none";
+		const button= document.querySelector("button")
+		button.disabled= true;
+		return mbttn;
+		}
+		
+		function road () {
+		
+		rwheelRow.style="display:block";
+		mtbB.style="display:none";
+		rwheelCompRow.style="display:block";
+		rframeRow.style="display:block";
+		rAeroRow.style="display:block";
+		rsizeBtnRow.style="display:block";
+		rColourRow.style="display:block";
+		rqtyRow.style="display:block";
+		rdiscRow.style="display:block";
+		rGroupRow.style="display:block";
+		rfGroupRow.style="display:block";
+		rdi1Row.style="display:block";
+		c1.style="display:block";
+		c2.style="display:block";
+		c3.style="display:block";
+		c4.style="display:block";
+		c5.style="display:block";
+		c6.style="display:block";
+		
+		place.style="display:block";
+		r+=1;
+		dvalue="No";
+		bttn="Please Enter Size";
+		mbttn="Please Enter Size";
+		cost=0;
+		}
+		
+		function mtb () {
+		
+		mwheelRow.style="display:block";
+		mwheelCompRow.style="display:block";
+		mframeRow.style="display:block";
+		mqtyRow.style="display:block";
+		mGroupRow.style="display:block";
+		mColourRow.style="display:block";
+		msizeBtnRow.style="display:block";
+		mtubeRow.style="display:block";
+		mcleatRow.style="display:block";
+		mshockRow.style="display:block";
+		mfGroupRow.style="display:block";
+		mdi2Row.style="display:block";
+		roadB.style="display:none";
+		m1.style="display:block";
+		m2.style="display:block";
+		m3.style="display:block";
+		m4.style="display:block";
+		m5.style="display:block";
+		
+		place.style="display:block";
+		m+=1;
+		tvalue="No";
+		cvalue="No";
+		bttn="Please Enter Size";
+		mbttn="Please Enter Size";
+		cost=0;
+		}
+		
+		function clea () {
+		mtbB.style="display:block";
+		roadB.style="display:block";
+		
+		rqtyRow.style="display:none";
+		rwheelRow.style="display:none";
+		myOrder.style="display:none";
+		rframeRow.style="display:none";
+		rwheelCompRow.style="display:none";
+		rAeroRow.style="display:none";
+		rsizeBtnRow.style="display:none";
+		rColourRow.style="display:none";
+		rdiscRow.style="display:none";
+		rGroupRow.style="display:none";
+		rfGroupRow.style="display:none";
+		rdi1Row.style="display:none";
+		
+		mwheelRow.style="display:none";
+		mwheelCompRow.style="display:none";
+		mframeRow.style="display:none";
+		mGroupRow.style="display:none";
+		mColourRow.style="display:none";
+		mqtyRow.style="display:none";
+		msizeBtnRow.style="display:none";
+		mtubeRow.style="display:none";
+		mcleatRow.style="display:none";
+		mshockRow.style="display:none";
+		shopid.style="display:none";
+		mfGroupRow.style="display:none";
+		mdi2Row.style="display:none";
+		
+		place.style="display:none";
+		r=1;
+		m=1;
+		button.disabled= false;
+		dvalue="No";
+		tvalue="No";
+		cvalue="No";
+		bttn="Please Enter Size";
+		mbttn="Please Enter Size";
+		cost=0;
+		di2value="No";
+		}
+		
+	
+	</script>
+
+</body>
